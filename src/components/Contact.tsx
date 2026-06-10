@@ -34,10 +34,10 @@ export default function Contact() {
           <div>
             <h3 className="font-sans text-lg font-semibold text-slate-900 mb-4">Availability</h3>
             <p className="font-sans text-sm text-slate-600 leading-relaxed mb-6">
-              Currently accepting selected contracts and consulting roles for developer tooling, systems engineering, and custom React designs.
+              Currently a 3rd year B.E. ECE student at RMK Engineering College, open to internships, collaborative student projects, and part-time opportunities in web development and embedded systems.
             </p>
             <span className="inline-flex items-center gap-1.5 font-mono text-xs font-semibold text-primary-container bg-primary-fixed/30 px-3 py-1 rounded-sm border border-primary-container/10">
-              Q3_STATUS // ACCEPTING_CLIENTS
+              Q3_STATUS // OPEN_TO_INTERNSHIPS
             </span>
           </div>
 

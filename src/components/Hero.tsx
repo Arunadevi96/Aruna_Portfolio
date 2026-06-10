@@ -16,8 +16,8 @@ export default function Hero() {
 
       {/* BODY-LG */}
       <p className="text-lg md:text-xl font-normal text-slate-600 leading-relaxed max-w-[700px] mb-12">
-        I am a software engineer specializing in developer tooling, systems programming, and high-performance user interfaces. 
-        Focusing on architectural order, robust type systems, and a <span className="font-semibold text-slate-900">"code-as-art"</span> philosophy.
+        I am an Electronics and Communication Engineering student at RMK Engineering College, passionate about embedded systems, IoT architecture, and high-performance software development. 
+        Bridging the gap between hardware and software with clean code and a <span className="font-semibold text-slate-900">"code-as-art"</span> philosophy.
       </p>
 
       {/* BUTTONS */}
